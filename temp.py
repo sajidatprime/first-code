@@ -1,0 +1,10 @@
+import streamlit as st
+name= st.text_input('Enter Your Name')
+st.subheader(name)
+DOB= st.date_input('Your Birthday')
+st.write(DOB)
+Age =st.number_input('Enter Your Age')
+st.title(Age)
+#photo= st.camera_input('Click Your Photo')
+#st.image(photo)
+st.video('https://www.youtube.com/watch?v=ezUgd46P4QM')
